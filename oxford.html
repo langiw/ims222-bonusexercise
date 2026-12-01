@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Explore Oxford, Ohio | Miami Freshman Field Guide</title>
+    <meta name="description" content="Explore Oxford, Ohio: local attractions, student-favorite restaurants, nearby hotels, and an interactive hotel cost estimator for Miami University families." />
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet" />
+    <!-- Materialize CSS 1.0.0 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css" />
+    <link rel="stylesheet" href="css/stylesv3.css" />
+</head>
+
+<body>
+    <a href="#main-content" class="skip-link">Skip to content</a>
+    <div class="site-topline">
+        <div class="container">
+            <span>THE FIRST-YEAR FIELD GUIDE · OXFORD, OHIO</span>
+            <span class="topline-right">Student project example · <a href="https://miamioh.edu/life-at-miami/new-students-orientation/orientation/guidebook/" target="_blank" rel="noopener noreferrer">Official guidebook</a></span>
+        </div>
+    </div>
+
+    <nav id="site-nav" aria-label="Primary navigation">
+        <div class="nav-wrapper container">
+            <a href="indexv2.html" class="brand-link" aria-label="Miami Freshman Guide homepage">
+                <img src="assets/Miami_Redhawks_logo.svg" alt="Miami RedHawks logo" class="brand-logo" />
+                <span class="brand-wordmark"><b>MIAMI UNIVERSITY</b><small>FRESHMAN FIELD GUIDE</small></span>
+            </a>
+            <div class="desktop-links">
+                <a href="indexv2.html">Home</a>
+                <a href="#!" class="dropdown-trigger" data-target="drop-0" aria-label="Getting Started menu">Getting Started <i class="material-icons" aria-hidden="true">expand_more</i></a>
+                <a href="#!" class="dropdown-trigger" data-target="drop-1" aria-label="Campus Life menu">Campus Life <i class="material-icons" aria-hidden="true">expand_more</i></a>
+                <a href="#!" class="dropdown-trigger active" data-target="drop-2" aria-label="Explore menu">Explore <i class="material-icons" aria-hidden="true">expand_more</i></a>
+                <a href="#!" class="dropdown-trigger" data-target="drop-3" aria-label="Support menu">Support <i class="material-icons" aria-hidden="true">expand_more</i></a>
+            </div>
+            <a class="nav-cta waves-effect waves-light" href="checklist.html">Get ready <i class="material-icons" aria-hidden="true">arrow_forward</i></a>
+            <button type="button" class="menu-button sidenav-trigger" data-target="mobile-nav" aria-label="Open mobile menu" aria-controls="mobile-nav">
+                <i class="material-icons" aria-hidden="true">menu</i>
+            </button>
+        </div>
+    </nav>
+
+    <ul id="drop-0" class="dropdown-content">
+        <li><a href="checklist.html">Freshman checklist</a></li>
+        <li><a href="orientation.html">Orientation &amp; Welcome</a></li>
+    </ul>
+    <ul id="drop-1" class="dropdown-content">
+        <li><a href="housing.html">Housing &amp; residence life</a></li>
+        <li><a href="dining.html">Dining &amp; food</a></li>
+        <li><a href="activities.html">Clubs &amp; activities</a></li>
+    </ul>
+    <ul id="drop-2" class="dropdown-content">
+        <li><a href="academics.html">Academics &amp; registration</a></li>
+        <li><a href="campus.html">Campus &amp; transportation</a></li>
+        <li><a href="oxford.html">Oxford</a></li>
+    </ul>
+    <ul id="drop-3" class="dropdown-content">
+        <li><a href="support.html">Health &amp; wellness</a></li>
+        <li><a href="faq.html">FAQs &amp; contact</a></li>
+    </ul>
+
+    <ul class="sidenav" id="mobile-nav" aria-label="Mobile navigation">
+        <li>
+            <div class="mobile-header">
+                <b>MIAMI FIELD GUIDE</b>
+                <p>Everything you need for day one.</p>
+            </div>
+        </li>
+        <li><a href="indexv2.html"><i class="material-icons" aria-hidden="true">home</i> Home</a></li>
+        <li><div class="subnav-label">Get started</div></li>
+        <li><a href="checklist.html"><i class="material-icons" aria-hidden="true">checklist</i> Freshman Checklist</a></li>
+        <li><a href="orientation.html"><i class="material-icons" aria-hidden="true">event</i> Orientation &amp; Welcome</a></li>
+        <li><div class="subnav-label">Campus life</div></li>
+        <li><a href="housing.html"><i class="material-icons" aria-hidden="true">hotel</i> Housing &amp; Residence Life</a></li>
+        <li><a href="dining.html"><i class="material-icons" aria-hidden="true">restaurant</i> Dining &amp; Food</a></li>
+        <li><div class="subnav-label">Academics</div></li>
+        <li><a href="academics.html"><i class="material-icons" aria-hidden="true">school</i> Academics &amp; Registration</a></li>
+        <li><a href="campus.html"><i class="material-icons" aria-hidden="true">map</i> Campus &amp; Transportation</a></li>
+        <li><div class="subnav-label">Explore</div></li>
+        <li><a href="oxford.html" class="active"><i class="material-icons" aria-hidden="true">local_activity</i> Oxford</a></li>
+        <li><a href="activities.html"><i class="material-icons" aria-hidden="true">groups</i> Clubs &amp; Activities</a></li>
+        <li><a href="support.html"><i class="material-icons" aria-hidden="true">favorite</i> Wellness &amp; Support</a></li>
+        <li><div class="subnav-label">Ask</div></li>
+        <li><a href="faq.html"><i class="material-icons" aria-hidden="true">help_outline</i> FAQs &amp; Contact</a></li>
+    </ul>
+
+    <main id="main-content">
+        <header class="page-hero">
+            <div class="container page-hero-grid">
+                <div>
+                    <div class="breadcrumbs">
+                        <a href="indexv2.html">Home</a> / <span>Explore</span> / <span>Oxford, Ohio</span>
+                    </div>
+                    <span class="eyebrow">YOUR COLLEGE TOWN</span>
+                    <h1>Welcome to Oxford, Ohio.</h1>
+                    <p>Brick-lined streets, wooded trails, local coffee shops, and classic college-town energy—discover what makes Oxford feel like home for students and visiting families alike.</p>
+                </div>
+                <div class="page-hero-icon" aria-hidden="true">
+                    <i class="material-icons">location_city</i>
+                </div>
+            </div>
+        </header>
+
+        <div class="page-main">
+            <div class="container">
+                <!-- Local Attractions -->
+                <section aria-labelledby="attractions-heading">
+                    <div class="section-header">
+                        <span class="eyebrow">THINGS TO DO</span>
+                        <h2 id="attractions-heading">Local attractions worth exploring.</h2>
+                        <p>Whether you have an hour between orientation sessions or a full family weekend, Oxford blends arts, history, and outdoor spaces right next to campus.</p>
+                    </div>
+                    <div class="three-col">
+                        <article class="info-card">
+                            <i class="material-icons" aria-hidden="true">storefront</i>
+                            <h3>Uptown Oxford &amp; High Street</h3>
+                            <p>Just steps from campus, Uptown features brick sidewalks, independent boutiques, the historic Uptown Park pavilion, and Saturday farmers markets.</p>
+                            <span class="pill-label"><i class="material-icons" aria-hidden="true">directions_walk</i> 5 min walk from campus</span>
+                        </article>
+                        <article class="info-card">
+                            <i class="material-icons" aria-hidden="true">park</i>
+                            <h3>Hueston Woods State Park</h3>
+                            <p>A 3,000-acre state park ten minutes north of town with hiking trails, Acton Lake boating, fossil hunting, and a nature center.</p>
+                            <span class="pill-label"><i class="material-icons" aria-hidden="true">directions_car</i> 10 min drive</span>
+                        </article>
+                        <article class="info-card">
+                            <i class="material-icons" aria-hidden="true">palette</i>
+                            <h3>Oxford Community Arts Center</h3>
+                            <p>Housed in a historic 1849 brick building, the OCAC hosts rotating art galleries, live concerts, and community workshops year-round.</p>
+                            <span class="pill-label"><i class="material-icons" aria-hidden="true">location_on</i> 10 S. College Ave</span>
+                        </article>
+                        <article class="info-card">
+                            <i class="material-icons" aria-hidden="true">museum</i>
+                            <h3>Richard &amp; Carole Cocks Art Museum</h3>
+                            <p>Located on Patterson Avenue, Miami's art museum offers free admission to five galleries and a scenic outdoor sculpture park.</p>
+                            <span class="pill-label"><i class="material-icons" aria-hidden="true">confirmation_number</i> Free admission</span>
+                        </article>
+                        <article class="info-card">
+                            <i class="material-icons" aria-hidden="true">directions_bike</i>
+                            <h3>Oxford Area Trail (OATS)</h3>
+                            <p>A paved multi-use trail winding through wooded ravines and connecting campus, Peffer Park, and local neighborhoods for walking and biking.</p>
+                            <span class="pill-label"><i class="material-icons" aria-hidden="true">terrain</i> Multi-use paved trail</span>
+                        </article>
+                        <article class="info-card">
+                            <i class="material-icons" aria-hidden="true">sports_hockey</i>
+                            <h3>Goggin Ice Center &amp; Yager Stadium</h3>
+                            <p>Catch a RedHawks hockey or football game, or drop in for public skating sessions at Goggin during family visits.</p>
+                            <span class="pill-label"><i class="material-icons" aria-hidden="true">stadium</i> Campus athletics</span>
+                        </article>
+                    </div>
+                </section>
+
+                <hr class="section-break" />
+
+                <!-- Local Restaurants -->
+                <section aria-labelledby="restaurants-heading">
+                    <div class="section-header">
+                        <span class="eyebrow">EAT LIKE A LOCAL</span>
+                        <h2 id="restaurants-heading">Favorite Oxford restaurants &amp; cafes.</h2>
+                        <p>From iconic steamed bagels to sit-down family dinners, Uptown Oxford has something for every craving and budget.</p>
+                    </div>
+                    <div class="two-col">
+                        <article class="directory-card">
+                            <div class="round-icon"><i class="material-icons" aria-hidden="true">bakery_dining</i></div>
+                            <div>
+                                <span class="microtag">OXFORD CLASSIC · $</span>
+                                <h3>Bagel &amp; Deli Shop</h3>
+                                <p>A Miami rite of passage on High Street famous for nearly 100 creative steamed bagel sandwiches—try the Crunch &amp; Munch or Messy Katie.</p>
+                            </div>
+                        </article>
+                        <article class="directory-card">
+                            <div class="round-icon"><i class="material-icons" aria-hidden="true">local_cafe</i></div>
+                            <div>
+                                <span class="microtag">COFFEE &amp; STUDY · $</span>
+                                <h3>Kofenya Coffee House</h3>
+                                <p>Cozy Uptown coffeehouse serving espresso drinks, house-made pastries, and plenty of seating for catching up with family or studying.</p>
+                            </div>
+                        </article>
+                        <article class="directory-card">
+                            <div class="round-icon"><i class="material-icons" aria-hidden="true">restaurant</i></div>
+                            <div>
+                                <span class="microtag">PUB &amp; FAMILY DINING · $$</span>
+                                <h3>Skipper's Pub &amp; Top Deck</h3>
+                                <p>Long-running local favorite known for gyros, burgers, and a relaxed second-floor patio overlooking High Street.</p>
+                            </div>
+                        </article>
+                        <article class="directory-card">
+                            <div class="round-icon"><i class="material-icons" aria-hidden="true">lunch_dining</i></div>
+                            <div>
+                                <span class="microtag">HISTORIC TAVERN · $$</span>
+                                <h3>Mac &amp; Joe's</h3>
+                                <p>Serving Oxford since 1946, Mac &amp; Joe's is a welcoming spot for wings, sandwiches, and hearty comfort food with Miami memorabilia on the walls.</p>
+                            </div>
+                        </article>
+                        <article class="directory-card">
+                            <div class="round-icon"><i class="material-icons" aria-hidden="true">local_dining</i></div>
+                            <div>
+                                <span class="microtag">CASUAL DINNER · $$</span>
+                                <h3>Gaslight Brewhouse</h3>
+                                <p>Upscale-casual brewpub offering wood-fired pizzas, seasonal entrees, and a comfortable dining room ideal for parent visits.</p>
+                            </div>
+                        </article>
+                        <article class="directory-card">
+                            <div class="round-icon"><i class="material-icons" aria-hidden="true">icecream</i></div>
+                            <div>
+                                <span class="microtag">SWEET TREATS · $</span>
+                                <h3>Graeter's Ice Cream</h3>
+                                <p>A beloved Ohio institution right on High Street—stop in for a scoop of Black Raspberry Chocolate Chip after a campus tour.</p>
+                            </div>
+                        </article>
+                    </div>
+                </section>
+
+                <hr class="section-break" />
+
+                <!-- Hotels & Interactive Cost Estimator -->
+                <section aria-labelledby="hotels-heading">
+                    <div class="section-header">
+                        <span class="eyebrow">STAY IN OXFORD</span>
+                        <h2 id="hotels-heading">Local hotels &amp; stay cost estimator.</h2>
+                        <p>Planning a trip for orientation, move-in, or Family Weekend? Browse nearby hotels and estimate your total stay including Oxford's 15.5% taxes and fees.</p>
+                    </div>
+
+                    <div class="split-col">
+                        <!-- Hotel List -->
+                        <div class="stack">
+                            <article class="panel hotel-card">
+                                <div class="hotel-card-head">
+                                    <h3>Fairfield by Marriott Inn &amp; Suites Oxford</h3>
+                                    <span class="hotel-rate-badge">~$165 / night</span>
+                                </div>
+                                <p class="muted">Modern Marriott property near Locust Street with complimentary breakfast, fitness center, and quick access to campus.</p>
+                                <span class="small-note">5056 College Corner Pike · ~0.8 mi from Uptown</span>
+                            </article>
+
+                            <article class="panel hotel-card">
+                                <div class="hotel-card-head">
+                                    <h3>Hampton Inn Oxford / Miami University Area</h3>
+                                    <span class="hotel-rate-badge">~$155 / night</span>
+                                </div>
+                                <p class="muted">Popular with visiting families for its indoor pool, hot breakfast, and walkable distance to South Quad and Uptown.</p>
+                                <span class="small-note">375 S. College Ave · ~0.5 mi from Uptown</span>
+                            </article>
+
+                            <article class="panel hotel-card">
+                                <div class="hotel-card-head">
+                                    <h3>The Elms Hotel</h3>
+                                    <span class="hotel-rate-badge">~$146 / night</span>
+                                </div>
+                                <p class="muted">Boutique hotel right in the heart of Uptown Oxford—step outside and you are immediately on Main and High Streets.</p>
+                                <span class="small-note">75 S. Main St · Uptown Oxford</span>
+                            </article>
+
+                            <article class="panel hotel-card">
+                                <div class="hotel-card-head">
+                                    <h3>Best Western Sycamore Inn</h3>
+                                    <span class="hotel-rate-badge">~$133 / night</span>
+                                </div>
+                                <p class="muted">Highly rated mid-range stay near Millett Hall with an indoor pool, complimentary breakfast, and spacious family rooms.</p>
+                                <span class="small-note">6 E. Sycamore St · ~0.5 mi from Uptown</span>
+                            </article>
+
+                            <article class="panel hotel-card">
+                                <div class="hotel-card-head">
+                                    <h3>Comfort Inn Oxford - University Area</h3>
+                                    <span class="hotel-rate-badge">~$88 / night</span>
+                                </div>
+                                <p class="muted">Budget-friendly option with an indoor pool, free parking, and a short drive to Miami's main campus.</p>
+                                <span class="small-note">5056 College Corner Pike · ~0.7 mi from Uptown</span>
+                            </article>
+
+                            <article class="panel hotel-card">
+                                <div class="hotel-card-head">
+                                    <h3>Sleep Inn &amp; Suites - Oxford</h3>
+                                    <span class="hotel-rate-badge">~$83 / night</span>
+                                </div>
+                                <p class="muted">Clean, affordable rooms with free breakfast and Wi-Fi, great for quick overnight campus visits.</p>
+                                <span class="small-note">5267 Hester Rd · ~1.0 mi from Uptown</span>
+                            </article>
+                        </div>
+
+                        <!-- Interactive Hotel Cost Estimator -->
+                        <aside class="interactive-box estimator-panel" aria-labelledby="estimator-heading">
+                            <span class="icon-label"><i class="material-icons" aria-hidden="true">calculate</i> Interactive Tool</span>
+                            <h3 id="estimator-heading">Hotel Cost Estimator</h3>
+                            <p class="small-note">Select a local hotel and enter your number of nights to estimate your total cost, including <strong>15.5% taxes &amp; fees</strong>.</p>
+
+                            <form id="hotelCostForm" class="estimator-form" novalidate>
+                                <div class="input-field">
+                                    <select id="hotelSelect" name="hotelSelect" aria-label="Choose an Oxford hotel">
+                                        <option value="" disabled selected>Choose a hotel</option>
+                                        <option value="165">Fairfield by Marriott Inn &amp; Suites ($165/night)</option>
+                                        <option value="155">Hampton Inn Oxford / Miami Univ. Area ($155/night)</option>
+                                        <option value="146">The Elms Hotel ($146/night)</option>
+                                        <option value="133">Best Western Sycamore Inn ($133/night)</option>
+                                        <option value="88">Comfort Inn Oxford ($88/night)</option>
+                                        <option value="83">Sleep Inn &amp; Suites Oxford ($83/night)</option>
+                                    </select>
+                                    <label for="hotelSelect">Select Hotel</label>
+                                </div>
+
+                                <div class="input-field">
+                                    <input id="nightsInput" name="nightsInput" type="number" min="1" max="30" value="2" required />
+                                    <label for="nightsInput" class="active">Number of Nights</label>
+                                </div>
+
+                                <button type="submit" id="costEstimateBtn" class="btn-large brand-btn waves-effect waves-light estimator-btn">
+                                    Cost Estimate <i class="material-icons right" aria-hidden="true">payments</i>
+                                </button>
+                            </form>
+
+                            <div id="hotelCostResult" class="output-card" role="status" aria-live="polite">
+                                Choose a hotel and enter the number of nights, then click <strong>Cost Estimate</strong> to see your projected total.
+                            </div>
+
+                            <p class="small-note estimator-disclaimer">
+                                *Rates are estimated standard averages researched from KAYAK, Momondo, HotelPlanner, and Trip.com. Prices fluctuate on peak university weekends.
+                            </p>
+                        </aside>
+                    </div>
+                </section>
+
+                <hr class="section-break" />
+
+                <!-- Rate Sources Strip -->
+                <section class="sources-strip" aria-label="Hotel rate sources">
+                    <div>
+                        <b>Hotel Rate Sources</b>
+                        <p class="small-note" style="margin:4px 0 0;">Nightly rate estimates were researched using <a href="https://www.kayak.com/Oxford-Hotels-Hampton-Inn-Oxford-Miami-University-Area-OH.686712.ksp" target="_blank" rel="noopener noreferrer">KAYAK</a>, <a href="https://www.momondo.com/hotels/oxford-ohio/The-Elms-Hotel.mhd65092.ksp" target="_blank" rel="noopener noreferrer">Momondo</a>, <a href="https://www.hotelplanner.com/Hotels/256967/Reservations-Hampton-Inn-Oxford-Miami-University-Area-Oxford-375-South-College-Ave-45056" target="_blank" rel="noopener noreferrer">HotelPlanner</a>, and <a href="https://us.trip.com/hotels/oxford-3-hotel-detail-2512437/best-western-sycamore-inn/" target="_blank" rel="noopener noreferrer">Trip.com</a>.</p>
+                    </div>
+                    <a class="text-link" href="campus.html">Explore campus &amp; transit <i class="material-icons" aria-hidden="true">arrow_forward</i></a>
+                </section>
+            </div>
+        </div>
+
+        <section class="section-pad-sm" style="padding-top:0">
+            <div class="container">
+                <div class="cta-banner">
+                    <div>
+                        <span class="eyebrow light">READY FOR MOVE-IN?</span>
+                        <h2>Keep your first-year prep on track.</h2>
+                        <p>Head over to the interactive Freshman Checklist to track your pre-arrival steps.</p>
+                    </div>
+                    <a class="btn-large waves-effect waves-light" href="checklist.html">Open the checklist <i class="material-icons" aria-hidden="true">arrow_forward</i></a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <div class="footer-brand">
+                        <img src="assets/Miami_Redhawks_logo.svg" alt="Miami RedHawks logo" class="brand-logo footer-logo" />
+                        <span>Freshman Field Guide</span>
+                    </div>
+                    <p>A student-made-style introduction to life at Miami University, Oxford, Ohio. Your new chapter starts here.</p>
+                </div>
+                <div>
+                    <h3>Get started</h3>
+                    <a href="checklist.html">Freshman checklist</a>
+                    <a href="orientation.html">Orientation &amp; Welcome</a>
+                    <a href="housing.html">Housing and residence life</a>
+                </div>
+                <div>
+                    <h3>Explore Miami</h3>
+                    <a href="dining.html">Dining &amp; food</a>
+                    <a href="academics.html">Academics</a>
+                    <a href="campus.html">Campus guide</a>
+                    <a href="oxford.html">Explore Oxford, Ohio</a>
+                    <a href="activities.html">Student activities</a>
+                </div>
+                <div>
+                    <h3>Here to help</h3>
+                    <a href="support.html">Support and wellness</a>
+                    <a href="faq.html">FAQs &amp; contact</a>
+                    <a href="https://miamioh.edu/life-at-miami/new-students-orientation/orientation/guidebook/" target="_blank" rel="noopener noreferrer">Official Miami guidebook</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>© 2026 Freshman Field Guide · Educational demonstration, not an official Miami University site.</span>
+                <span>Always verify deadlines, services, and policies on <a href="https://miamioh.edu/" target="_blank" rel="noopener noreferrer">MiamiOH.edu</a>.</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Materialize JavaScript must load before our custom JavaScript -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js"></script>
+    <script src="js/mainv3.js"></script>
+</body>
+
+</html>
